@@ -5,10 +5,10 @@ Code R du mémoire de master **« Typologie floristique et structurale des forê
 
 - Auteur : Hildebrand Simon
 - Direction : L. Nusbaumer (CJBG / UNIGE), A. Guisan (UNIL), A.Havinga (CJBG / UNIGE)
-- DOI (archive Zenodo) : [à compléter]
-
-Les analyses reposent sur 327 relevés linéaires (protocole de Chatelain, 1996) réalisés dans les massifs
-forestiers du nord de Madagascar. Le mémoire décrit la méthode en détail ; ce dépôt fournit le code
+- DOI (archive Zenodo) : https://doi.org/10.5281/zenodo.25297624
+- 
+Les analyses reposent sur 327 relevés linéaires (protocole de Chatelain, 1996) réalisés dans les massifs forestiers du nord de Madagascar.
+Le mémoire décrit la méthode en détail ; ce dépôt fournit le code
 qui produit tous les résultats, figures et tableaux.
 
 ## Organisation

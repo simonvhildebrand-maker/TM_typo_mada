@@ -1,0 +1,20 @@
+# Fichiers de session R
+.Rhistory
+.RData
+.RDataTmp*
+*.RData
+.Rproj.user/
+
+# Sorties régénérées par le script
+figures/
+*.html
+
+# Données de relevés non publiées
+donnees/gen.csv
+donnees/spe.csv
+donnees/fam.csv
+donnees/contacts_bruts.csv
+donnees/brut_compil/
+donnees/bd_croisement/
+*.xlsx
+*.xls
